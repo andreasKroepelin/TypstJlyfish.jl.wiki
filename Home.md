@@ -1,1 +1,1 @@
-Welcome to the juyst wiki!
+![logo](https://raw.githubusercontent.com/andreasKroepelin/juyst/main/assets/logo.svg)
