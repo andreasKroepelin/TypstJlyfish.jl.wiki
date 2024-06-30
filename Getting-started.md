@@ -4,7 +4,7 @@ You have to do these steps only once per machine.
 
 Install the Julia package `Juyst` from the General Registry by opening a Julia
 REPL and typing `]` to enter the package mode.
-then execute the command `add Juyst`:
+Then execute the command `add Juyst`:
 ```julia-repl
 julia> ]
 
