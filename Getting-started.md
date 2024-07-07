@@ -1,14 +1,14 @@
-# Before using Juyst
+# Before using Jlyfish
 
 You have to do these steps only once per machine.
 
-Install the Julia package `Juyst` from the General Registry by opening a Julia
+Install the Julia package `TypstJlyfish` from the General Registry by opening a Julia
 REPL and typing `]` to enter the package mode.
 Then execute the command `add Juyst`:
 ```julia-repl
 julia> ]
 
-(@v1.10) pkg> add Juyst
+(@v1.10) pkg> add TypstJlyfish
 ```
 
 That's it!
