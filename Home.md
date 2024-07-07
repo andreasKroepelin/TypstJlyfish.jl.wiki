@@ -1,5 +1,8 @@
 ![logo](https://raw.githubusercontent.com/andreasKroepelin/TypstJlyfish.jl/main/assets/logo.svg)
 
+> [!NOTE]
+> This wiki is incomplete so far, unfortunately.
+
 Welcome to the Jlyfish wiki!
 
 Jlyfish is a package for Typst and Julia that allows interoperation between
